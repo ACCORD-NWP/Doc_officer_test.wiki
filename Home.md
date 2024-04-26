@@ -10,6 +10,6 @@
 
 * GMAPDOC:  https://www.umr-cnrm.fr/gmapdoc/
 * GitHub: https://github.com/ACCORD-NWP
-* HIRLAM wiki: https://hirlam.github.io/HarmonieSystemDocumentation/
+* HIRLAM system documentation: https://hirlam.github.io/HarmonieSystemDocumentation/
 * LACE Forum: https://www.rclace.eu/forum/
 * RC LACE DA web page: https://www.rclace.eu/?page=11
