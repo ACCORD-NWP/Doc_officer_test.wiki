@@ -25,11 +25,10 @@ System Area Leader: Benedict Strajnar
 ### [[DAsKIT implementation support]]
 
 The new teams correspond to new packages in DA1-9 in RWP: "*Draft RWP2024*":https://docs.google.com/spreadsheets/d/1k7VC8CsJFGunrW-tccW1TjlAv33YOwiu4PoWYYEFEek/edit#gid=1687001628
+
 Previous RT&ST Teams: [[ResearchAndSupportTeams]]
 
 ## [[DA Working Weeks]]
-
-
 
 ## [[Reporting]]
 
