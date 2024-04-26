@@ -48,16 +48,6 @@ No need to write @accord-nwp.org in the name-of-list.  </pre>
 * Slack: ACCORD-DA (join here: https://join.slack.com/t/accord-da/signup) open to met.ie,met.no,smhi.se,dmi.dk,fmi.fi,knmi.nl,aemet.es,ipma.pt,meteo.fr,gov.si,chmi.cz,cirus.dhz.hr,vedur.is,meteo.lt,mgm.gov.tr,met.hu,meteo.be,shmu.sk,zamg.ac.at 
 
 
-### Previous RT&ST Teams: [[ResearchAndSupportTeams]]
 
-##  [[Working Weeks]]
-
-## [[DAsKIT implementation support]]
-
-## [[Reporting]]
-
-## [[ACCORD scientific visits, stays]]
-
-## [[Scientific references]]
 
 
