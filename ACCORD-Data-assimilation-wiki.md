@@ -1,5 +1,4 @@
 
-# ACCORD Data Assimilation
 
 **DA Area Leader: Benedict Strajnar**
 
