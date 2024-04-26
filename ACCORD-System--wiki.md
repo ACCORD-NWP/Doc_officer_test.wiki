@@ -1,5 +1,4 @@
 
-# ACCORD System
 
 **System Area Leader: Daniel Santos Muñoz**
 
