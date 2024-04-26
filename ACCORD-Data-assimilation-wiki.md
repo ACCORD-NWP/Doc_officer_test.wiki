@@ -22,20 +22,20 @@ System Area Leader: Benedict Strajnar
 
 ### [[RD9]]: AI/ML methods for data assimilation 
 
+### [[DAsKIT implementation support]]
+
 The new teams correspond to new packages in DA1-9 in RWP: "*Draft RWP2024*":https://docs.google.com/spreadsheets/d/1k7VC8CsJFGunrW-tccW1TjlAv33YOwiu4PoWYYEFEek/edit#gid=1687001628
+Previous RT&ST Teams: [[ResearchAndSupportTeams]]
+
+## [[DA Working Weeks]]
 
 
-### Previous RT&ST Teams: [[ResearchAndSupportTeams]]
-
-## [[Working Weeks]]
-
-## [[DAsKIT implementation support]]
 
 ## [[Reporting]]
 
-## [[ACCORD scientific visits, stays]]
+## [[ACCORD scientific visits, stays about DA]]
 
-## [[Scientific references]]
+## [[Scientific references related to DA]]
 
 ## Communication
 
