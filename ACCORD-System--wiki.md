@@ -1,9 +1,7 @@
 ![accord_finish ai](https://github.com/ACCORD-NWP/Doc_officer_test/assets/12233522/70d0180b-95a1-4c12-88b7-37ebe215386c)
 
 
- # System
-
-### System Area Leader: Daniel Santos Muñoz
+**System Area Leader: Daniel Santos Muñoz**
 
 ##  System team members and group email
 
