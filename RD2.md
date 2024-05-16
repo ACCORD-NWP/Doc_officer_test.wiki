@@ -4,7 +4,6 @@
 
 * Jana Sanchez Arriola
 * Maud Martet
-* xx
  
 
 ## Members
